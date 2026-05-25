@@ -51,6 +51,12 @@ app.post("/auth/register", register);
 app.post("/posts", verifyToken, createPost);
 
 /* ROUTES */
+// app.use("/",()=>{
+//   return(
+//     <></>
+//   )
+//   // console.log("hamza")/
+// })
 app.use("/auth", authRoutes);
 app.use("/users", userRoutes);
 app.use("/posts", postRoutes);
